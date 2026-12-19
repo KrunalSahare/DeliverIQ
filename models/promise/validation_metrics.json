@@ -1,0 +1,15 @@
+{
+  "n": 800,
+  "within_promise": 725,
+  "late_orders": 75,
+  "coverage": 0.90625,
+  "average_promise_min": 60.50925845709548,
+  "median_promise_min": 54.376254555083364,
+  "mean_late_overrun_min": 3.7578472284223454,
+  "median_late_overrun_min": 2.725956921826281,
+  "average_promise_buffer_min": 10.488280930728513,
+  "raw_q90_pinball_loss": 1.1944526908606374,
+  "calibrated_q90_pinball_loss": 1.233386523374142,
+  "coverage_ci95_low": 0.8840653874194213,
+  "coverage_ci95_high": 0.9245517756634669
+}

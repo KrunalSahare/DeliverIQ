@@ -1,0 +1,71 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments and package/build output
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+site-packages/
+.eggs/
+*.egg-info/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Jupyter and test caches
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs, temporary files, and editor/OS files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Competition data: locally supplied and not redistributed
+Data/raw/deliveriq_train.csv
+Data/raw/deliveriq_test.csv
+Data/raw/deliveriq_sample_submission.csv
+
+# Private competition outputs
+submissions/*.csv
+
+# Row-level validation outputs derived from restricted competition data
+reports/regression_error_analysis.csv
+reports/classification_error_analysis.csv
+reports/promise_engine_validation.csv
+
+.env
+.env.*
+!.env.example
+
+Data/raw/deliveriq_train.csv
+Data/raw/deliveriq_test.csv
+Data/raw/deliveriq_sample_submission.csv
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/

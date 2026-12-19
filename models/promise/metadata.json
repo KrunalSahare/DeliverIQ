@@ -1,0 +1,29 @@
+{
+  "selected_model": "HistGradientBoosting q90",
+  "features": [
+    "city",
+    "weekday",
+    "weather",
+    "traffic",
+    "vehicle",
+    "distance_km",
+    "restaurant_prep_min",
+    "items",
+    "order_hour",
+    "rider_rating",
+    "rider_experience_months",
+    "festival_day",
+    "multiple_deliveries",
+    "restaurant_rating"
+  ],
+  "target": "delivery_min",
+  "target_coverage": 0.9,
+  "proper_training_rows": 1600,
+  "calibration_rows": 1600,
+  "calibration_strategy": "city",
+  "group_calibration_minimum_n": 100,
+  "development_rows": 3200,
+  "untouched_evaluation_rows": 800,
+  "conformal_exchangeability_assumption": "Calibration and future orders are exchangeable; distribution shift may invalidate marginal coverage.",
+  "coverage_scope": "Marginal coverage only; no per-order or subgroup guarantee."
+}

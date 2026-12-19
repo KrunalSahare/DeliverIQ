@@ -1,0 +1,24 @@
+{
+  "correction_min": 1.266943240206146,
+  "group_corrections_min": {
+    "Bengaluru": 3.601052057525308,
+    "Delhi": 2.7703915800828938,
+    "Hyderabad": -1.021338815406672,
+    "Mumbai": 3.916279091714351,
+    "Pune": -2.071610001719094
+  },
+  "calibration_group_counts": {
+    "Pune": 341,
+    "Mumbai": 336,
+    "Hyderabad": 324,
+    "Delhi": 314,
+    "Bengaluru": 285
+  },
+  "selected_scope": "city",
+  "selected_min_group_n": 100,
+  "selected_target_coverage": 0.9,
+  "target_coverage": 0.9,
+  "n_calibration": 1600,
+  "order_statistic_k_1_indexed": 1441,
+  "method": "one-sided split conformal residual quantile"
+}

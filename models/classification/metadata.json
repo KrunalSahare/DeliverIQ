@@ -1,0 +1,59 @@
+{
+  "selected_regression": "ANN (TensorFlow Keras)",
+  "selected_classification": "Logistic Regression",
+  "regression_cv": {
+    "status": "ok",
+    "runtime_seconds": 33.75,
+    "error": "",
+    "r2_mean": 0.9581987064509017,
+    "r2_std": 0.0031450305350553395,
+    "rmse_mean": 4.883592154168539,
+    "rmse_std": 0.17343406402862033,
+    "mae_mean": 3.7786511382102974,
+    "mae_std": 0.11775410278386643
+  },
+  "classification_cv": {
+    "status": "ok",
+    "runtime_seconds": 0.35,
+    "error": "",
+    "roc_auc_mean": 0.8141739854684824,
+    "roc_auc_std": 0.01471086828569639,
+    "accuracy_mean": 0.75225,
+    "accuracy_std": 0.018695754865744228,
+    "precision_mean": 0.635110181320036,
+    "precision_std": 0.02422766432949879,
+    "recall_mean": 0.7397923875432525,
+    "recall_std": 0.0247592302006897,
+    "f1_mean": 0.6833422742581698,
+    "f1_std": 0.022442884815561847
+  },
+  "estimated_validation_score": {
+    "r2": 0.9581987064509017,
+    "roc_auc": 0.8141739854684824,
+    "gini": 0.6283479709369648,
+    "regression_contribution": 47.90993532254508,
+    "classification_contribution": 31.41739854684824,
+    "score": 79.32733386939333
+  },
+  "score_baseline": 74.4,
+  "score_target": 76.9,
+  "seed": 42,
+  "features": [
+    "city",
+    "weekday",
+    "weather",
+    "traffic",
+    "vehicle",
+    "distance_km",
+    "restaurant_prep_min",
+    "items",
+    "order_hour",
+    "rider_rating",
+    "rider_experience_months",
+    "festival_day",
+    "multiple_deliveries",
+    "restaurant_rating"
+  ],
+  "cv": "5-fold shuffled KFold (regression), stratified KFold (classification)",
+  "ann": "TensorFlow/Keras; dense inputs and fold-local preprocessing"
+}

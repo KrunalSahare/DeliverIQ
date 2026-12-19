@@ -1,0 +1,5 @@
+task,model,status,best_cv_score,best_params,runtime_seconds,reason
+regression,HistGradientBoosting,ok,0.9369928440962622,"{""model__learning_rate"": 0.08, ""model__max_leaf_nodes"": 15}",6.15,
+regression,XGBoost,ok,0.9364723286169886,"{""model__learning_rate"": 0.06, ""model__max_depth"": 3}",1.89,
+classification,Logistic Regression,not_applicable,,,,No compact safe tuning grid configured for this estimator.
+classification,XGBoost,ok,0.8118614692437024,"{""model__learning_rate"": 0.06, ""model__max_depth"": 3}",1.94,
