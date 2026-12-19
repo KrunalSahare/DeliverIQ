@@ -1,0 +1,23 @@
+task,model,config_id,primary_metric,score_mean,score_std,best_iteration_mean,status
+regression,AdaBoost regression,1,r2_mean,0.6198627438393035,0.010829961725131806,,ok
+regression,AdaBoost regression,2,r2_mean,0.6141565748573341,0.0063700127463460305,,ok
+regression,AdaBoost regression,3,r2_mean,0.6233818337075601,0.024408341086774532,,ok
+regression,AdaBoost regression,4,r2_mean,0.7361661919820341,0.010722543085292986,,ok
+regression,AdaBoost regression,5,r2_mean,0.7355748944243254,0.009422718385004589,,ok
+regression,AdaBoost regression,6,r2_mean,0.7354421398273773,0.014014815423508945,,ok
+classification,AdaBoost classification,1,roc_auc_mean,0.7431067961066461,0.01119998910891381,,ok
+classification,AdaBoost classification,2,roc_auc_mean,0.7688317174293333,0.01136157368060978,,ok
+classification,AdaBoost classification,3,roc_auc_mean,0.7944483789462101,0.009756832602148493,,ok
+classification,AdaBoost classification,4,roc_auc_mean,0.7871609017002713,0.005317041118331793,,ok
+classification,AdaBoost classification,5,roc_auc_mean,0.7825505584570119,0.00697402213927131,,ok
+classification,AdaBoost classification,6,roc_auc_mean,0.7827620054423052,0.005638383696932856,,ok
+regression,XGBoost regression,1,r2_mean,0.9418933315573672,0.0102556261316376,1251.3333333333333,ok
+regression,XGBoost regression,2,r2_mean,0.935103464154681,0.0140972163722303,608.3333333333334,ok
+regression,XGBoost regression,3,r2_mean,0.9435994296745388,0.0039328553016981,881.0,ok
+classification,XGBoost classification,1,roc_auc_mean,0.8054099570378828,0.0098393598681946,223.0,ok
+classification,XGBoost classification,2,roc_auc_mean,0.8025007445203073,0.0141615792108333,190.66666666666663,ok
+classification,XGBoost classification,3,roc_auc_mean,0.8100940302032024,0.0095440118658503,161.0,ok
+regression,AdaBoost,existing_5fold_cv,r2_mean,0.73197826547663,0.0158903247786548,,ok_reference
+regression,XGBoost,existing_5fold_cv,r2_mean,0.9382525831874348,0.0062495897703446,,ok_reference
+classification,AdaBoost,existing_5fold_cv,roc_auc_mean,0.7375517168994914,0.0213942129426926,,ok_reference
+classification,XGBoost,existing_5fold_cv,roc_auc_mean,0.812273918431192,0.0148604926483572,,ok_reference

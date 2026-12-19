@@ -183,3 +183,37 @@ The script loads the saved regression and classifier models plus the authorized 
 - Monitor promise coverage, duration, and late overruns after deployment; use future time-based or grouped validation when timestamps or entity IDs are available.
 - The holdout frontier showed one observed policy dominating the selected policy on that partition, but changing the policy from those results would reuse evaluation data. Use a fresh validation sample to reconsider the deployment choice.
 - Add genuine application screenshots only after capturing the running dashboard.
+
+## Additional regression and boosting experiments
+
+Supplemental experiments compare linear and polynomial regression (degrees 2 and 3), raw versus `log1p` delivery-time targets, and standardized coefficient interpretations. AdaBoost is tuned separately for regression and classification. XGBoost tuning uses nested outer evaluation folds with an inner validation set for genuine early stopping; preprocessing is fit only on the inner fitting partition.
+
+### Supplemental experiment results
+
+The additional five-fold regression comparison found that degree-2 Polynomial Regression on `log1p(delivery_min)`, inverse-transformed to minutes for evaluation, achieved mean R² **0.9356**, RMSE **6.08 minutes**, and MAE **4.36 minutes**. The raw-target Linear Regression baseline in this supplemental experiment achieved R² **0.9023**, RMSE **7.48 minutes**, and MAE **5.30 minutes**. The previously selected production regression model was not replaced.
+
+Dedicated three-fold boosting tuning selected AdaBoost regression at R² **0.7362**, AdaBoost classification at ROC-AUC **0.7944**, XGBoost regression at R² **0.9436** (RMSE **5.69 minutes**), and XGBoost classification at ROC-AUC **0.8101**. These are supplemental tuning results, not the primary five-fold competition score or a private leaderboard result.
+
+XGBoost early stopping was genuinely executed with an inner `eval_set`, `early_stopping_rounds=25`, and separate untouched outer evaluation folds. All **18/18** fold-level XGBoost runs stopped before their configured maximum estimator count. Best-iteration results are in `reports/model_comparison/xgboost_early_stopping.csv`.
+
+Evidence files:
+- [Raw/log and polynomial regression comparison](reports/model_comparison/regression_target_scale_comparison.csv)
+- [Regression coefficients](reports/model_comparison/regression_coefficients.csv)
+- [Regression coefficient interpretation](reports/regression_coefficient_analysis.md)
+- [AdaBoost tuning](reports/model_comparison/adaboost_tuning.csv)
+- [XGBoost tuning](reports/model_comparison/xgboost_tuning.csv)
+- [XGBoost early-stopping fold results](reports/model_comparison/xgboost_early_stopping.csv)
+- [Boosting model analysis](reports/boosting_model_analysis.md)
+- [Regression polynomial comparison plot](reports/figures/regression_polynomial_comparison.png)
+- [Boosting comparison plot](reports/figures/boosting_model_comparison.png)
+- [XGBoost early-stopping plot](reports/figures/xgboost_early_stopping.png)
+
+These results are supplemental training-set cross-validation experiments, not private leaderboard results. The existing selected production models and Promise Engine policy remain unchanged.
+
+To reproduce the additional regression and boosting experiments after placing the authorized training CSV in `Data/raw/`, run:
+
+```powershell
+python src/advanced_experiments.py
+```
+
+This runs the raw/log and polynomial regression comparison, coefficient extraction, dedicated AdaBoost tuning, and XGBoost tuning with inner-validation early stopping. Use `--skip-xgb` to run the regression and AdaBoost parts only.
